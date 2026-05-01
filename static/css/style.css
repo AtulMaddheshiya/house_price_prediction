@@ -1,0 +1,161 @@
+/* =========================
+   GLOBAL
+========================= */
+
+body {
+    background: linear-gradient(135deg, #eef2f7, #d9e4f5);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.card {
+    border: none;
+    border-radius: 14px;
+    animation: fadeIn 0.6s ease;
+    background: #ffffff;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+/* =========================
+   TITLE
+========================= */
+
+h2 {
+    font-weight: 700;
+    color: #2c3e50;
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+.form-control {
+    border-radius: 10px;
+    border: 2px solid #e4e7ec;
+    padding: 10px 14px;
+    transition: 0.3s;
+}
+
+.form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.15rem rgba(0,123,255,0.25);
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #34495e;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.btn-primary {
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0,123,255,0.4);
+}
+
+/* =========================
+   RESULT BOX
+========================= */
+
+.alert-success {
+    border-radius: 12px;
+    border: none;
+    animation: slideUp 0.5s ease;
+    background: linear-gradient(135deg, #e6f9f0, #d4f5e4);
+}
+
+.alert-success h2 {
+    font-weight: 700;
+    color: #1e7e34;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+    .card {
+        padding: 15px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    .btn-primary {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
+
+/* =========================
+   INPUT HOVER EFFECT
+========================= */
+
+.form-control:hover {
+    border-color: #007bff;
+}
+
+/* =========================
+   GLASS EFFECT (OPTIONAL)
+========================= */
+
+.container {
+    backdrop-filter: blur(6px);
+}
+
+/* =========================
+   SMOOTH TRANSITIONS
+========================= */
+
+* {
+    transition: all 0.2s ease;
+}
